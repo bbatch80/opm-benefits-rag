@@ -1,0 +1,31 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project-specific
+pdfs/
+*.pdf
+data/raw_documents.json
+
+# OS
+.DS_Store
+Thumbs.db
